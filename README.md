@@ -7,7 +7,8 @@ The goal of this portfolio is to showcase the projects, technologies, and engine
 ## 🔗 Live Portfolio
 
 View the portfolio here: 
-👉 [dev-harsh.onrender.com](https://dev-harsh.onrender.com)
+👉 [harsh-for-nike.onrender.com](https://harsh-for-nike.onrender.com
+)
 
 ## 🎯 Why This Portfolio?
 
@@ -73,7 +74,7 @@ My background spans full-stack development, cloud deployments, API design, CI/CD
 Feel free to connect with me through:
 
 • **- 💼[LinkedIn](https://www.linkedin.com/in/iharshpathakk)**<br>
-•  **- ✨[Portfolio](https://dev-harsh.onrender.com)**<br>
+•  **- ✨[Portfolio](https://harsh-for-nike.onrender.com)**<br>
 •  **- 📧 [mail.devharsh@gmail.com](mailto:mail.devharsh@gmail.com)**<br>
 
 ## Disclaimer
